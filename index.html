@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon - Hakim Diabetics & Diagnostics Center</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            height: 100vh;
+            background-color: #0f172a; /* ডার্ক মডার্ন ব্যাকগ্রাউন্ড */
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            padding: 20px;
+        }
+        /* ব্যাকগ্রাউন্ড ওয়াটারমার্ক লোগো */
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 380px; /* লোগোর সাইজ প্রয়োজনমতো ছোট-বড় করতে পারো */
+            max-width: 80%;
+            opacity: 0.08; /* ওয়াটারমার্ক হালকা বা গাঢ় করতে 0.05 থেকে 0.15 এর মধ্যে রাখো */
+            z-index: 1;
+            pointer-events: none;
+        }
+        .content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background: rgba(56, 189, 248, 0.15);
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            border-radius: 50px;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        p {
+            font-size: 1.25rem;
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+        .footer {
+            position: absolute;
+            bottom: 25px;
+            z-index: 2;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+        .footer span {
+            color: #38bdf8;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ব্যাকগ্রাউন্ড লোগো -->
+    <img src="logo.png" alt="Watermark Logo" class="watermark">
+
+    <!-- মূল লেখা -->
+    <div class="content">
+        <div class="badge">Under Construction</div>
+        <h1>Coming Soon</h1>
+        <p>Stay tuned with <strong>Hakim Diabetics and Diagnostics Center</strong></p>
+    </div>
+
+    <!-- ডেভেলপার ক্রেডিট -->
+    <div class="footer">
+        Developed by <span>MahimDev</span>
+    </div>
+
+</body>
+</html>
